@@ -1,0 +1,6 @@
+{
+  "name": "VIDEX",
+  "description": "Adaptive, optimized native streaming player for low and mid-end Android devices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
